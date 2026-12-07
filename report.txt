@@ -1,0 +1,23 @@
+===== TEXT FILE ANALYZER REPORT =====
+Generated on : 2026-12-07 23:05:00
+Source file  : sample.txt
+
+--- File Statistics ---
+Lines      : 5
+Words      : 46
+Characters : 350
+
+--- Top 5 Most Frequent Words ---
+is              : 4
+python          : 4
+and             : 2
+to              : 2
+also            : 1
+
+--- Unique Words (Alphabetical) ---
+also, and, anytime, at, because, can, clean, contact, data, department, development, easy, feedback, for, in, is, its, learn, or, out, powerful, project, python, queries, quickly, reach, readable, science, send, students, syntax, the, to, used, web, widely, you
+
+--- Extracted Email IDs ---
+- info@example.com
+- support.ict@marwadi.edu.in
+- shreya.dev2026@gmail.com
