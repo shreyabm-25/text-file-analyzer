@@ -1,0 +1,5 @@
+Python is easy. Python is powerful. Python is widely used in data science, automation, and web development.
+Students learn Python quickly because its syntax is clean and readable.
+
+For project queries, contact info@example.com or reach out to the department at support.ict@marwadi.edu.in.
+You can also send feedback to shreya.dev2026@gmail.com anytime.
